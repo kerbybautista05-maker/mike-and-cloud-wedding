@@ -1081,3 +1081,44 @@ body.invitation-locked {
     color: #b98a91;
     font-style: italic;
 }
+
+.reserved-seats {
+    background: #fff5f7;
+    text-align: center;
+    padding: 80px 20px;
+    color: #a66b78;
+}
+
+.reserved-label {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+.reserved-seats h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    letter-spacing: 5px;
+    margin: 10px 0;
+}
+
+.reserved-subtitle {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-style: italic;
+}
+
+.reserved-divider {
+    width: 70px;
+    height: 1px;
+    background: #d8a8b1;
+    margin: 25px auto;
+}
+
+.reserved-couple {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
