@@ -1122,3 +1122,56 @@ body.invitation-locked {
     letter-spacing: 3px;
 }
 
+
+.rsvp-section {
+    background: #fff5f7;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.rsvp-subtitle {
+    color: #b98a91;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.rsvp-section h2 {
+    color: #a66b78;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-style: italic;
+}
+
+.rsvp-description {
+    color: #80636b;
+    max-width: 350px;
+    margin: 15px auto 25px;
+    line-height: 1.7;
+}
+
+.rsvp-qr {
+    background: white;
+    padding: 12px;
+    width: 190px;
+    margin: auto;
+    border: 1px solid #e8cbd1;
+}
+
+.rsvp-qr img {
+    width: 100%;
+    display: block;
+}
+
+.rsvp-instruction {
+    color: #a66b78;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+.rsvp-footer {
+    color: #80636b;
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-top: 25px;
+}
