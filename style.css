@@ -870,6 +870,7 @@ body.invitation-locked {
 
 .envelope-letter {
     position: absolute;
+    z-index: 2;
 
     width: 85%;
     height: 120px;
@@ -887,7 +888,7 @@ body.invitation-locked {
 
     font-family: 'Cormorant Garamond', serif;
 
-    transition: transform .8s ease;
+    transition: transform .8s ease, z-index 0s;
 }
 
 .envelope-letter span {
@@ -951,13 +952,17 @@ body.invitation-locked {
     background: #d49eaa;
 }
 
+/* OPEN ENVELOPE FLAP */
 .landing-page.opening .envelope-flap {
     transform: rotateX(180deg);
 }
 
+/* BRING INVITATION PAPER TO FRONT */
 .landing-page.opening .envelope-letter {
-    transform: translateY(-85px);
+    z-index: 6;
+    transform: translateY(-110px);
 }
+
 
 .landing-page.opening {
     opacity: 0;
